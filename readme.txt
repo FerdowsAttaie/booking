@@ -10,3 +10,5 @@ i will learn in here
 
 // I made first solution
 // I made second soltuion
+
+// I know how to code so i made better solution 1
