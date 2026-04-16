@@ -13,3 +13,5 @@ i will learn in here
 
 // I know how to code so i made better solution 1
 // I know so i made anotehr one 
+// Fuck you 
+// Anote rfuck
