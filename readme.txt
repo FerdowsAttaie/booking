@@ -12,3 +12,4 @@ i will learn in here
 // I made second soltuion
 
 // I know how to code so i made better solution 1
+// I know so i made anotehr one 
