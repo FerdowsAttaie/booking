@@ -15,3 +15,9 @@ i will learn in here
 // I know so i made anotehr one 
 // Fuck you 
 // Anote rfuck
+
+
+// This is my first commit
+// second cheery commit 
+
+// This is the best code of my life
