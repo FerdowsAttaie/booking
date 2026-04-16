@@ -6,3 +6,6 @@ i will learn in here
 -- I am working on this project but my fucking boss wants me to work on another
 
 // I fixed a bug creatdd by my colleagute
+
+
+// I made first solution
